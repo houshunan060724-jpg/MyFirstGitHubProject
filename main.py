@@ -6,3 +6,5 @@ def introduce():
 
 if __name__ == "__main__":
     introduce()
+
+print("This is my first Python project.")
